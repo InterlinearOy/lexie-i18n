@@ -1624,5 +1624,9 @@
     "lexieNudgeStart": "Hyvä alku. Katso palautteesta, mitä vielä puuttuu, ja muokkaa vastaustasi.",
     "lexieNudge": "Katso palautteesta, mitä vastauksesta vielä puuttuu, ja muokkaa sitä.",
     "modelAnswerLine": "Mallivastaus: {answer}"
+  },
+  "trueFalse": {
+    "true": "Oikein",
+    "false": "Väärin"
   }
 }
