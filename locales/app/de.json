@@ -1413,5 +1413,9 @@
     "lexieNudgeStart": "Ein guter Anfang. Im Feedback steht, was noch fehlt: Bearbeite deine Antwort.",
     "lexieNudge": "Im Feedback steht, was der Antwort noch fehlt: Bearbeite sie.",
     "modelAnswerLine": "Eine Musterantwort: {answer}"
+  },
+  "trueFalse": {
+    "true": "Richtig",
+    "false": "Falsch"
   }
 }

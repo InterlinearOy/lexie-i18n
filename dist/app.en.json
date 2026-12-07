@@ -1624,5 +1624,9 @@
     "lexieNudgeStart": "A good start. The feedback shows what is still missing: edit your answer.",
     "lexieNudge": "The feedback shows what the answer is still missing: edit it.",
     "modelAnswerLine": "A model answer: {answer}"
+  },
+  "trueFalse": {
+    "true": "True",
+    "false": "False"
   }
 }
